@@ -1,7 +1,10 @@
 [project]
-name = "notion-mgr"
-version = "0.1.0"
-description = "Add your description here"
+name = "notion-task-mgr"
+version = "0.1.0a1"
+description = "a cli client for notion task manage"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "requests>=2.32.5",
+    "zhdate>=0.1",
+]
